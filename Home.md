@@ -11,7 +11,7 @@
 ### Level
 Grey boxing added:
 
-* Level scene added.
+* Level 1 added.
 
 ### Props
 *Empty*
