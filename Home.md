@@ -1,5 +1,5 @@
 Version 0.1.0
-Player
+### Player
 * Character controller added.
 * Jump deleted.
 * Transform in bat form.
@@ -7,10 +7,7 @@ Player
 * Vampire model added.
 * Bat model added.
 
-Level
+### Level
 Grey boxing added:
 
 * Level scene added
-
-
-* 2 character models, 1 transformed, 1 untransformed.
