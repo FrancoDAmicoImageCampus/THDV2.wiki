@@ -1,7 +1,16 @@
-# Welcome to the THDV2 wiki!
+Version 0.1.0
+Player
+* Character controller added.
+* Jump deleted.
+* Transform in bat form.
+* Transformed, ascend and descend.
+* Vampire model added.
+* Bat model added.
 
-Character controller, WASD.
-Transform, press "R".
-While transformed press "SPACE" and "C" to ascend or descend, respectively.
-1 level, divided in an exterior area and a interior area.
-2 character models, 1 transformed, 1 untransformed.
+Level
+Grey boxing added:
+
+* Level scene added
+
+
+* 2 character models, 1 transformed, 1 untransformed.
