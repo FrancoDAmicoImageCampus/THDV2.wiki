@@ -3,7 +3,7 @@
 * Character controller added.
 * Jump deleted.
 * Transform in bat form.
-* Transformed, ascend and descend (fly mechanic)
+* Transformed, ascend and descend (fly mechanic).
 * Vampire model added.
 * Bat model added.
 
