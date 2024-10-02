@@ -2,6 +2,7 @@
 ### Player
 * Character controller added.
 * Jump deleted.
+* Crouch deleted
 * Transform in bat form.
 * Transformed, ascend and descend (fly mechanic).
 * Vampire model added.
