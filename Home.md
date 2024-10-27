@@ -1,3 +1,17 @@
+## Version 0.1.1
+### Enemy
+* Follow Player behaviour added.
+* On colision with player, level restarts.
+
+### Sunlight
+* Sunlight zone added.
+* Player standing on the zone recives damage.
+
+### Level
+* Level Redesigned
+
+-----------------
+
 ## Version 0.1.0
 ### Player
 * Character controller added.
