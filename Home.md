@@ -31,10 +31,4 @@ Grey boxing added:
 
 * Level 1 added.
 
-### Props
-*Empty*
-
-### Sounds
-*Empty*
-
 
