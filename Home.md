@@ -10,6 +10,10 @@
 ### Level
 * Level Redesigned
 
+### UI
+* Health value added.
+
+
 -----------------
 
 ## Version 0.1.0
@@ -28,9 +32,6 @@ Grey boxing added:
 * Level 1 added.
 
 ### Props
-*Empty*
-
-### UI
 *Empty*
 
 ### Sounds
