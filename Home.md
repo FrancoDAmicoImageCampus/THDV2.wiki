@@ -1,4 +1,14 @@
-## Version 0.1.1
+## Version 0.3.0
+### Enemy
+* IA added
+#### Two behaviours:
+##### Normal behaviour: Walks between 4 different points. 
+##### Attack behaviour: Chases player when walking to close.
+##### When in attack behaviour, if player gets far away, returns to normal behaviour
+
+-----------------
+
+## Version 0.2.0
 ### Enemy
 * Follow Player behaviour added.
 * On colision with player, level restarts.
@@ -12,7 +22,6 @@
 
 ### UI
 * Health value added.
-
 
 -----------------
 
