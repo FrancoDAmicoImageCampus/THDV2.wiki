@@ -9,7 +9,7 @@
 * Level redesigned
 
 ### Sunlight
-* Visually implemented shadows to better help players understad where is safe to be.
+* Visually implemented shadows to better help players understand where is safe to be.
 
 ### Objective
 * Assassination target added.
