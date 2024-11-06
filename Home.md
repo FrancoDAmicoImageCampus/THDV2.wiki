@@ -1,10 +1,22 @@
 ## Version 0.3.0
 ### Enemy
-* IA added
-#### Two behaviours:
-##### Normal behaviour: Walks between 4 different points. 
-##### Attack behaviour: Chases player when walking to close.
-##### When in attack behaviour, if player gets far away, returns to normal behaviour
+* IA with two behaviours added.
+* Normal behaviour: Walks between 4 different points. 
+* Attack behaviour: Chases player when walking to close.
+* When in attack behaviour, if player gets far away, returns to normal behaviour
+
+### Level
+* Level redesigned
+
+### Sunlight
+* Visually implemented shadows to better help players understad where is safe to be.
+
+### Objective
+* Assassination target added.
+
+### Player
+* Walking speed increased to 15 (from 5).
+* Running speed increased to 50 (from 35).
 
 -----------------
 
